@@ -114,7 +114,7 @@ async def query_rag(
     )
 
     system_prompt = """
-You are a helpful assistant. Try to always produce an answer to the persons request.
+You are a helpful assistant. Make sure to always produce an answer to the request.
 You have access to a the following sources of information based on the users question.
 
 SOURCES:
