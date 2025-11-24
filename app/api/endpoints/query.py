@@ -76,7 +76,7 @@ async def run_openai_query(
         {"role": "user", "content": query},
     ]
     response = await async_openai_client.chat.completions.create(
-        model="gpt-4o",
+        model="gpt-5-mini",
         messages=openai_messages,
         max_completion_tokens=512,
     )

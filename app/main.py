@@ -38,7 +38,7 @@ async def lifespan(app: FastAPI):
     # Store these in the app state
     app.state.qdrant_client = qdrant_client
     app.state.openai_async_client = initialize_async_openai_deployment(
-        deployment_name="gpt-4o-copilot"
+        deployment_name="gpt-5-mini"
     )
     app.state.openai_async_embedder = initialize_async_openai_deployment(
         deployment_name="text-embedding-3-large"
