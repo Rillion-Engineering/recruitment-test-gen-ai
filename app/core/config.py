@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     QDRANT_PORT: int = 6333
     QDRANT_COLLECTION_NAME: str = "data"
     AZURE_OPENAI_ENDPOINT: str = "https://deveurillionopenai.openai.azure.com"
-    AZURE_API_VERSION: str = "2025-03-01-preview"
+    AZURE_API_VERSION: str = "2025-04-01-preview"
     # CORS Configuration
     BACKEND_CORS_ORIGINS: list[str] = [
         "*"

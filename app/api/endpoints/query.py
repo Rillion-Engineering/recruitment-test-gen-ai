@@ -72,11 +72,11 @@ async def run_openai_query(
     async_openai_client: AsyncAzureOpenAI,
 ) -> str:
     openai_messages = [
-        {"role": "system", "content": system_prompt},
+        {"role": "developer", "content": system_prompt},
         {"role": "user", "content": query},
     ]
     response = await async_openai_client.chat.completions.create(
-        model="gpt-5-mini",
+        model="gpt-5-chat",
         messages=openai_messages,
         max_completion_tokens=512,
     )
@@ -114,7 +114,7 @@ async def query_rag(
     )
 
     system_prompt = """
-You are a helpful assistant. 
+You are a helpful assistant. Try to always produce an answer to the persons request.
 You have access to a the following sources of information based on the users question.
 
 SOURCES:
