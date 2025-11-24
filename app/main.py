@@ -66,8 +66,8 @@ def create_app():
     print("   ╚═╝   ╚══════╝╚══════╝   ╚═╝    ╚═╝  ╚═╝╚═╝     ╚═╝ v%s" % "0.1.0")
     print("\n")
     print("| 📚 Documentation 📚")
-    print("| redoc: http://0.0.0.0:8003/redoc")
-    print("| swagger: http://0.0.0.0:8003/docs")
+    print("| redoc: http://localhost:8003/redoc")
+    print("| swagger: http://localhost:8003/docs")
     print("\n\n")
 
     app = FastAPI(
